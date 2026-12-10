@@ -1,10 +1,10 @@
 #include <iostream>
 
 #include "Challenge.h"
-#include "Four.h"
-#include "One.h"
-#include "Three.h"
-#include "Two.h"
+#include "Challenges/Four.h"
+#include "Challenges/One.h"
+#include "Challenges/Three.h"
+#include "Challenges/Two.h"
 
 using namespace std;
 int main() {
