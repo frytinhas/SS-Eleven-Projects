@@ -16,6 +16,12 @@ add_executable(CMakeProject
         src/Challenges/Three.h
         src/Challenges/Four.cpp
         src/Challenges/Four.h
+        src/Challenges/Five.h
+        src/Challenges/Five.cpp
+        src/Challenges/Six.h
+        src/Challenges/Six.cpp
+        src/Challenges/Seven.h
+        src/Challenges/Seven.cpp
 )
 
 target_include_directories(CMakeProject PRIVATE
