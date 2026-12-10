@@ -1,6 +1,9 @@
 #include <iostream>
 
 #include "Challenge.h"
+#include "Five.h"
+#include "Seven.h"
+#include "Six.h"
 #include "Challenges/Four.h"
 #include "Challenges/One.h"
 #include "Challenges/Three.h"
@@ -12,7 +15,10 @@ int main() {
     two second;
     three third;
     four fourth;
-    challenge* challenges[] = {&first, &second, &third, &fourth};
+    five fifth;
+    six sixth;
+    seven seventh;
+    challenge* challenges[] = {&first, &second, &third, &fourth, &fifth, &sixth, &seventh};
 
     int number = 1;
     for (const auto& current : challenges)
