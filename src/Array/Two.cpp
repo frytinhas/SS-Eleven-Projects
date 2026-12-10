@@ -3,19 +3,19 @@
 #include <iostream>
 #include <ostream>
 
-void Two::Run()
+void two::run()
 {
-    const int quiz = 4;
-    const int students = 5;
+    constexpr int quiz = 2;
+    constexpr int students = 3;
     double notes[quiz][students];
     
     //read the notes
     for (int q = 0; q < quiz; q++)
     {
-        cout << "insert " << students << " notes of each student in question " << (q + 1) << ": ";
-        for (int a = 0; a < students; a++)
+        cout << "Insert " << students << " students notes for quiz " << q + 1 << ":\n";
+        for (int s = 0; s < students; s++)
         {
-            cin >> notes[q][a];
+            cin >> notes[q][s];
         }
     }
     
@@ -30,7 +30,7 @@ void Two::Run()
             addition += notes[q][a];
         }
         cout << "Total points of this student " << (a + 1) << ": " << addition << endl;
-        cout << "Total points of this student " << (a + 1) << ": " << (addition / quiz) << endl;
+        cout << "Average points of this student " << (a + 1) << ": " << (addition / quiz) << endl;
     }
     
     //calculate per questions (lines)
