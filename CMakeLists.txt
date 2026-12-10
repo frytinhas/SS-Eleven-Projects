@@ -7,11 +7,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(CMakeProject 
         src/main.cpp
         src/Challenge.cpp
-        src/Two.cpp
-        src/Three.cpp
-        src/Three.h
-        src/Two.h
         src/Challenge.h
-        src/Four.cpp
-        src/Four.h
+        src/Challenges/One.cpp
+        src/Challenges/One.h
+        src/Challenges/Two.cpp
+        src/Challenges/Two.h
+        src/Challenges/Three.cpp
+        src/Challenges/Three.h
+        src/Challenges/Four.cpp
+        src/Challenges/Four.h
 )
