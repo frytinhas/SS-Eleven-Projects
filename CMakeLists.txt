@@ -17,3 +17,8 @@ add_executable(CMakeProject
         src/Challenges/Four.cpp
         src/Challenges/Four.h
 )
+
+target_include_directories(CMakeProject PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}/src
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/Challenges
+)
