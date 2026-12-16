@@ -1,6 +1,11 @@
 #include "One.h"
 #include <iostream>
 
+one::one()
+{
+    question_number = 1;
+}
+
 void one::run()
 {
     string time;

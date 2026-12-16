@@ -18,12 +18,19 @@ int main() {
     five fifth;
     six sixth;
     seven seventh;
-    challenge* challenges[] = {&first, &second, &third, &fourth, &fifth, &sixth, &seventh};
+    challenge* challenges[] = {//&first,
+        &second
+        /*, &third
+        , &fourth
+        , &fifth
+        , &sixth
+        , &seventh*/
+    };
 
     int number = 1;
     for (const auto& current : challenges)
     {
-        cout << "/// CHALLENGE " << number++ << " ///" << endl;
+        cout << "/// QUESTION " << current->question_number << " ///" << endl;
         current->run();
     }
     
