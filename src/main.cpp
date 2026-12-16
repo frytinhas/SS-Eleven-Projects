@@ -19,9 +19,9 @@ int main() {
     six sixth;
     seven seventh;
     challenge* challenges[] = {//&first,
-        &second
-        /*, &third
-        , &fourth
+        //&second
+         &third
+        /*, &fourth
         , &fifth
         , &sixth
         , &seventh*/
