@@ -9,7 +9,7 @@ one::one()
 void one::run()
 {
     string time;
-    cout<<"Enter a 12 hour-time ";
+    cout<<"Enter a 12 hour-time:\n";
     bool isNight = false;
     
     //gets the input of the string
@@ -18,7 +18,7 @@ void one::run()
     //checks if is lower case
     for (const auto& ch : time)
     {
-        if (tolower(ch) == 'p')
+        if (ch >= 'A' && ch <= 'z' && tolower(ch) == 'p')
         {
             isNight=true;
             break;
@@ -28,17 +28,17 @@ void one::run()
     string timeNumbers;
     for (const auto& ch : time)
     {
-        if (isdigit(ch))
+        if (ch >= '0' && ch <= '9')
         {
             timeNumbers += ch;
         }
     }
 
-    string hours = timeNumbers.length() > 3 ? string() + timeNumbers[0] + timeNumbers[1] : "0" + timeNumbers[0];
-    const string minutes = string() + timeNumbers[timeNumbers.length() - 2] + timeNumbers[timeNumbers.length() - 1];
+    string hours = string() + timeNumbers[0] + timeNumbers[1];
     
-    int number = stoi(hours);
-    if (isNight)
+    int number = ((hours[0] - '0') * 10) + hours[1] - '0';
+    number = number > 24 ? 24 : number;
+    if (isNight && number <= 12)
     {
         number = number == 12 ? 12 : number + 12;
     }
@@ -49,6 +49,9 @@ void one::run()
     
     hours = to_string(number);
     
-    cout << time << " ->" << endl;
+    const string minutes = timeNumbers.length() > 3 ?
+        string() + timeNumbers[2] + 
+        timeNumbers[3] : "00";
+    cout << time << " -> ";
     cout << hours << ":" << minutes << endl;
 }

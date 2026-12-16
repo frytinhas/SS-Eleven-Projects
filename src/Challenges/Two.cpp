@@ -10,6 +10,7 @@ two::two()
 
 void two::run()
 {
+    cout << "Enter a sentence and discover the average word quantity:\n";
     string message;
     getline(cin, message);
     // Add a null space on end to count the last word
@@ -31,7 +32,9 @@ void two::run()
         currentLetters++;
     }
     
-    cout << "Word Quantity: " << wordCounter 
+    cout 
+    << "Word Quantity: " << wordCounter 
     << "\nLetter Quantity: " << letterQuantity << endl
-    << fixed << setprecision(1) << letterQuantity / wordCounter << endl;
+    << "Average Letter per Word: " 
+    << fixed << setprecision(1) << letterQuantity / wordCounter;
 }

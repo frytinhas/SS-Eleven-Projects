@@ -26,6 +26,7 @@ bool three::canCheck(char& charToCheck)
 
 void three::run()
 {
+    cout << "Please enter a palindrome (or no):\n";
     string message;
     getline(cin, message);
     bool bItsPalindrome = true;
