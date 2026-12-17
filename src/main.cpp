@@ -18,12 +18,12 @@ int main() {
     five fifth;
     six sixth;
     seven seventh;
-    challenge* challenges[] = {&first,
+    challenge* challenges[] = {/*&first,
         &second,
         &third
-        /*, &fourth
-        , &fifth
-        , &sixth
+        , &fourth
+        , */&fifth
+        /*, &sixth
         , &seventh*/
     };
     
