@@ -22,9 +22,9 @@ int main() {
         &second,
         &third
         , &fourth
-        , */&fifth
-        /*, &sixth
-        , &seventh*/
+        , &fifth
+        , &sixth
+        */, &seventh
     };
     
     for (const auto& current : challenges)

@@ -4,5 +4,6 @@
 class six : public challenge
 {
 public:
+    six();
     virtual void run() override;
 };

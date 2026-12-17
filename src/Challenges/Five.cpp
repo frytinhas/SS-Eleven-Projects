@@ -8,6 +8,7 @@ five::five()
 
 void five::run()
 {
+    cout << "Lets discover the smallest and largest words (stop when receive a four letter word)\n";
     string word;
     string largestWord = "";
     string smallestWord = "zzzzzzzzzzzzzzzzzzzzz";
