@@ -4,6 +4,7 @@
 five::five()
 {
     question_number = 6;
+    goal = "A program that finds the “smallest” and “largest” in a series of words.";
 }
 
 void five::run()

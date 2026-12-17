@@ -4,6 +4,7 @@
 three::three()
 {
     question_number = 4;
+    goal = "A program to test whether the input is a palindrome";
 }
 
 bool three::canCheck(char& charToCheck)

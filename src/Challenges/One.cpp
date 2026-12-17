@@ -4,6 +4,7 @@
 one::one()
 {
     question_number = 1;
+    goal = "A program that will convert a 12-hour time to 24-hour form";
 }
 
 void one::run()

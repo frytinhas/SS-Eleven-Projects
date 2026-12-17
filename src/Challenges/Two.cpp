@@ -6,11 +6,12 @@
 two::two()
 {
     question_number = 3;
+    goal = "A program that determines the average word length for a sentence.";
 }
 
 void two::run()
 {
-    cout << "Enter a sentence and discover the average word quantity:\n";
+    cout << "Enter a sentence:\n";
     string message;
     getline(cin, message);
     // Add a null space on end to count the last word

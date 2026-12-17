@@ -4,6 +4,7 @@
 six::six()
 {
     question_number = 8;
+    goal = "A program that translates an alphabetic phone number into numeric form";
 }
 
 void six::run()
